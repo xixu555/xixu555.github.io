@@ -2,106 +2,183 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aurora Engineering Studio · 工程自动化与数字工具官方门户</title>
+<title>极光反加班小工坊 · Aurora Engineering Studio</title>
 <link rel="stylesheet" href="portal.css">
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <div class="brand"><span class="brand-dot"></span><span>Aurora Engineering Studio</span></div>
+    <div class="brand"><span class="brand-dot"></span><span>🐱 极光反加班小工坊 · Aurora Engineering Studio</span></div>
     <nav class="nav-links" aria-label="主导航">
-      <a href="#products">产品与定价 / Pricing</a>
-      <a href="#checkout">购买与交付 / Checkout</a>
-      <a href="terms.html">服务条款 / Terms</a>
-      <a href="privacy.html">隐私政策 / Privacy</a>
-      <a href="refund.html">退款说明 / Refund</a>
+      <a href="#live-demo">🎮 在线试玩</a>
+      <a href="#comic-proof">📸 实拍漫画</a>
+      <a href="#media-wall">📺 视频与开源</a>
+      <a href="#products">🛒 工具小卖部</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refund.html">Refund</a>
     </nav>
   </div>
 </header>
+
 <section class="hero">
   <div class="wrap">
-    <div class="hero-badges">
-      <span class="pill">Offline-First Engineering Tools</span>
-      <span class="pill">CAD / P&amp;ID / Office Automation</span>
-      <span class="pill">Compliant Global &amp; CN Checkout</span>
-    </div>
-    <h1>工程自动化工具与高效数字工作流<br>Engineering Automation &amp; Productivity Tools</h1>
-    <p>专注工业工程 CAD/P&amp;ID 批量处理、技术文档智能解析与离线优先自动化工具。面向国内外工程师与独立团队提供透明定价、即时数字交付与合规支付体验。</p>
-    <div class="cta-row">
-      <a class="btn btn-light" href="#products">浏览工具与价格 / View Pricing</a>
-      <a class="btn btn-outline" href="#checkout">联系与购买通道 / Official Channels</a>
+    <div class="hero-shell">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="pill">⚡ 打工人自救实验室</span>
+            <span class="pill cyan">🐱 零广告腔 · 先白嫖开源</span>
+            <span class="pill pink">🛠️ 仪表工程师真实踩坑</span>
+          </div>
+          <h1>不想再为找图纸和写周报加班？<br>欢迎来到我的好玩 AI 小工坊！</h1>
+          <div class="hero-bubble">
+            💬 <strong>说人话版介绍</strong>：这里没有“赋能/抓手/企业级生态”那套枯燥广告词。我就是一个被杂乱文件夹和 AutoCAD 报错折磨多年的仪表工程师，顺手把给自己省命的<strong>免费国产 AI 配置、3 秒文件地图脚本、工程排错清单</strong>全做成了好玩又顺手的小工具。开源版直接免费拿去玩，觉得真香再请我喝杯奶茶！
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-yellow" href="#live-demo">🎮 先直接在线试玩工具</a>
+            <a class="btn btn-cyan" href="https://github.com/xixu555/aurora-file-tree-map" target="_blank" rel="noopener">🎁 GitHub 免费白嫖 MIT 版</a>
+            <a class="btn btn-pink" href="https://ifdian.net/a/aurora_studio" target="_blank" rel="noopener">🧋 去爱发电支持全套</a>
+          </div>
+        </div>
+        <div>
+          <img class="hero-art" src="hero_anime_lab.png" alt="极光反加班小工坊动漫插画与小猫助手">
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
 <main class="wrap">
-  <section id="products">
-    <h2>核心数字工具与服务定价 · Products &amp; Pricing</h2>
-    <p class="sub">所有软件工具均为原创交付，支持标准文档指引与透明一次性/服务制计费。All prices are transparent one-time licenses or scheduled consulting slots.</p>
+  <section id="live-demo">
+    <div class="sec-head">
+      <h2>🎮 别光听我吹，直接在网页里试玩真东西！</h2>
+    </div>
+    <p class="sub">下面这个窗口不是假截图——而是开源脚本 <code>tree_visualizer.py</code> 3 秒生成的<strong>真·可交互文件地图</strong>！试着在搜索框里输入 <code>.dwg</code>、<code>.py</code> 或 <code>AutoCAD</code>，或者点「全部收起/展开」玩玩看（<a href="demo_tree_map.html" target="_blank" rel="noopener">点这里全屏打开试玩 ↗</a>）：</p>
+    <iframe class="demo-frame" src="demo_tree_map.html" title="aurora-file-tree-map 在线交互试玩"></iframe>
+  </section>
+
+  <section id="comic-proof">
+    <div class="sec-head">
+      <h2>📸 真实运行截图 &amp; 动漫风反加班小漫画</h2>
+    </div>
+    <p class="sub">看工具好不好用，直接看实机跑起来的画面和痛点对比图，拒绝干巴巴的 PPT 官话！</p>
     <div class="grid-3">
+      <article class="card tint-cyan">
+        <span class="sku-tag cyan">实机截图 · 零依赖</span>
+        <h3>3 秒把乱成灾难的硬盘变成可搜索网页</h3>
+        <img class="shot-img" src="shot_tree_map.png" alt="文件树交互地图真实运行截图">
+        <p>纯 Python 标准库生成，断网也能直接用浏览器秒搜几千份图纸文档，绝不上传任何隐私文件。</p>
+      </article>
+      <article class="card tint-pink">
+        <span class="sku-tag pink">趣味漫画 · 前后反差</span>
+        <h3>找《最终版_v8.dwg》像考古？一招治愈</h3>
+        <img class="comic-img" src="comic_douyin_cover_01.png" alt="打工人找文件前后对比动漫图">
+        <p>告别满屏「新建文件夹(27)」，免费开源脚本直接把项目目录可视化，头发保卫战第一步！</p>
+      </article>
+      <article class="card tint-yellow">
+        <span class="sku-tag">避坑实测 · 0 梯子</span>
+        <h3>别给野路子 AI 中转交智商税</h3>
+        <img class="comic-img" src="comic_bili_cover_01.png" alt="Cherry Studio 直连5大国产免费大模型动漫封面">
+        <p>智谱 Flash、DeepSeek、阿里百炼、本地 Ollama 哪个真免费、哪个不跑路，5 分钟全配通。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="media-wall">
+    <div class="sec-head">
+      <h2>📺 来我的视频号、专栏和开源仓库一起玩</h2>
+    </div>
+    <p class="sub">日常踩坑吐槽、实机录屏教程和免费脚本都会同步更在这些地方，先看干货交个朋友，完全不强买强卖：</p>
+    <div class="grid-2">
+      <article class="card tint-purple">
+        <span class="sku-tag cyan">B站 6.7 年老号 · 3 大合集已上线</span>
+        <h3>📺 B站「在看寿司」：硬核又轻松的录屏实操</h3>
+        <p>已建好《国产免费AI零梯子提效实战》《个人知识库与项目文件可视化》《AutoCAD排错与工程师自动化脚本》3 个官方合集，主打一个看懂就能照抄。</p>
+        <a class="btn btn-cyan" href="https://space.bilibili.com/525062316" target="_blank" rel="noopener">去 B 站逛逛主页 ↗</a>
+      </article>
+      <article class="card tint-pink">
+        <span class="sku-tag pink">抖音 · 60 秒反加班短片</span>
+        <h3>🎬 抖音「宝之汲汲·AI与工程提效」</h3>
+        <p>前 2 秒直接看实机效果，不废话不画饼！评论区直接留你最头疼的文件整理或 CAD 报错，挑有意思的直接拍实操解法。</p>
+        <a class="btn btn-yellow" href="https://www.douyin.com/user/MS4wLjABAAAAfuHQy0klOgLwvaLjc_Ag5rvGNJ-djx_zXWWEvubmsiM" target="_blank" rel="noopener">去抖音看置顶实拍 ↗</a>
+      </article>
+      <article class="card tint-cyan">
+        <span class="sku-tag">GitHub 开源 · MIT 免费白嫖</span>
+        <h3>💻 GitHub「Aurora Studio (xixu555)」</h3>
+        <p>代码透明可查，零依赖单文件 <code>aurora-file-tree-map</code> 已 MIT 开源上架，欢迎直接 Clone / 点 Star 提 Issue 一起整活。</p>
+        <a class="btn btn-cyan" href="https://github.com/xixu555/aurora-file-tree-map" target="_blank" rel="noopener">去 GitHub 白嫖源码 ↗</a>
+      </article>
+      <article class="card tint-yellow">
+        <span class="sku-tag pink">公众号深度长文 + 爱发电数字工坊</span>
+        <h3>✍️ 公众号「你也在寻找」&amp; 爱发电数字套件库</h3>
+        <p>微信搜公众号「你也在寻找」看 AI 编程与效率工作流深度拆解长文；全部 4 套原创数字工具包与图文配置手册均托管在爱发电官方工坊。</p>
+        <a class="btn btn-yellow" href="https://ifdian.net/a/aurora_studio" target="_blank" rel="noopener">逛极光智算爱发电工坊 ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="sec-head">
+      <h2>🛒 实在小卖部 · Tools &amp; Transparent Pricing</h2>
+    </div>
+    <p class="sub">免费开源版管够日常；如果想省下自己折腾配环境的半天时间，直接拿我整理好的全套文档 + 完整脚本包（国内走爱发电微信/支付宝，海外支持 Creem MoR 美元合规结算）：</p>
+    <div class="grid-4">
       
         <article class="card">
-          <span class="sku-tag">SKU-AI-COURSE-PACK</span>
-          <h3>AI 大模型实战课程与工作流资源包</h3>
-          <div class="en-title">AI Model Practical Course & Workflow Resource Pack</div>
+          <span class="sku-tag cyan">SKU-01 · 奶茶钱入门</span>
+          <h3>Cherry Studio + 国产免费大模型零梯子实战包</h3>
+          <div class="en-title">Zero-Proxy Free AI Setup & 50 Prompt Pack</div>
+          <div class="price">¥19.9 <small>/ $5 USD</small></div>
+          <p>别给野路子中转交智商税！5 分钟直连智谱/DeepSeek/百炼/本地 Ollama，附 50 套写周报、修表格、写代码的打工人保命提示词。</p>
+          <a class="btn btn-primary" href="https://ifdian.net/item/92ff6392025e11f2be3b525400c8052f" target="_blank" rel="noopener">去爱发电拿走 (¥19.9) →</a>
+        </article>
+        <article class="card">
+          <span class="sku-tag yellow">SKU-02 · 硬盘救星</span>
+          <h3>个人知识库搭建 + 文件交互地图完整套件</h3>
+          <div class="en-title">Personal KB + File Tree Visualizer & Health Check</div>
+          <div class="price">¥39.9 <small>/ $9 USD</small></div>
+          <p>找文件像考古？除了 GitHub 免费开源单脚本，完整包还带三层知识库模板、重复大文件体检脚本与 AI 自动提炼工作流。</p>
+          <a class="btn btn-primary" href="https://ifdian.net/item/9525db7c026511f2a75052540083324c" target="_blank" rel="noopener">去爱发电拿走 (¥39.9) →</a>
+        </article>
+        <article class="card">
+          <span class="sku-tag pink">SKU-03 · 工程急救箱</span>
+          <h3>AutoCAD 崩溃排错指南 + 图纸/PDF 批处理套件</h3>
+          <div class="en-title">AutoCAD Crash Rescue & PDF/Doc Batch Toolkit</div>
+          <div class="price">¥99 <small>/ $19 USD</small></div>
+          <p>交图前 AutoCAD 闪退想砸键盘？直接上踩坑总结的急救清单 + PDF 表格/工程文档批量解析脚本，省下的时间够睡好几觉。</p>
+          <a class="btn btn-primary" href="https://ifdian.net/item/1bf5a5e6026711f2827052540083324c" target="_blank" rel="noopener">去爱发电拿走 (¥99) →</a>
+        </article>
+        <article class="card">
+          <span class="sku-tag cyan">SKU-04 · 极客顶配</span>
+          <h3>多机 SSH 互联与 24×7 多模型协同调度实战手册</h3>
+          <div class="en-title">Multi-PC SSH & 24x7 Multi-Model AI Orchestration</div>
           <div class="price">¥199 <small>/ $29 USD</small></div>
-          <p>覆盖主流大模型实战部署、提示词工程、Cherry Studio 多模型配置与高效率自动化案例课程及配套资料。</p>
-          <p class="en-title">Hands-on AI model deployment course, prompt library, multi-model desktop workflows, and downloadable templates.</p>
-          <a class="btn btn-primary" href="#checkout">查看合规购买与交付 / Order &amp; Delivery</a>
-        </article>
-        <article class="card">
-          <span class="sku-tag">SKU-DEV-COMPONENTS</span>
-          <h3>CAD / 办公自动化软件组件与脚本套件</h3>
-          <div class="en-title">CAD & Office Automation Components & Scripts Kit</div>
-          <div class="price">¥99 <small>/ $15 USD</small></div>
-          <p>开箱即用的 DXF/DWG 批量出图组件、Word/Excel/PDF 智能提取与报表汇总软件组件包。</p>
-          <p class="en-title">Ready-to-use DXF/DWG batch drafting components plus Word, Excel, and PDF extraction & reporting toolkits.</p>
-          <a class="btn btn-primary" href="#checkout">查看合规购买与交付 / Order &amp; Delivery</a>
-        </article>
-        <article class="card">
-          <span class="sku-tag">SKU-SEASONAL-CUSTOM</span>
-          <h3>1对1 定制开发部署 & 节日精选好物/礼盒直发通道</h3>
-          <div class="en-title">1-on-1 Custom Setup & Curated Seasonal Gift Storefront</div>
-          <div class="price">¥499 <small>/ $79 USD</small></div>
-          <p>承接个人/团队自动化系统定制部署，并同步接入节日热点小商品与精选礼盒（经官方小店/闲鱼担保直发）。</p>
-          <p class="en-title">Tailored workflow setup for teams plus curated seasonal gift boxes fulfilled via regulated marketplace storefronts.</p>
-          <a class="btn btn-primary" href="#checkout">查看合规购买与交付 / Order &amp; Delivery</a>
+          <p>家里旧笔记本、台式机、云服务器别吃灰！手把手搭一套闲置算力协同调度架构，白天不卡主业，晚上自动跑批整理资料。</p>
+          <a class="btn btn-primary" href="https://ifdian.net/item/3730ac7a026711f2afc152540083324c" target="_blank" rel="noopener">去爱发电拿走 (¥199) →</a>
         </article>
     </div>
   </section>
+
   <section id="checkout">
-    <h2>官方合规支付与联系矩阵 · Official Checkout &amp; Channels</h2>
-    <p class="sub">本站绝不收集或留存您的任何银行卡号/CVV，所有支付均由持牌第三方平台安全托管完成。</p>
-    <div class="grid-2">
-      <div class="card">
-        <span class="sku-tag">Domestic · 中国大陆通道</span>
-        <h3>国内购买与自动发货（微信 / 支付宝）</h3>
-        <p><strong>极光智算工作室 · 爱发电官方主页</strong>：<a href="https://ifdian.net/a/aurora_studio" target="_blank" rel="noopener">https://ifdian.net/a/aurora_studio</a></p>
-        <p>在售 4 款原创数字套件：<a href="https://ifdian.net/item/92ff6392025e11f2be3b525400c8052f" target="_blank" rel="noopener">SKU-01 国产AI指南 ¥19.9</a> · <a href="https://ifdian.net/item/9525db7c026511f2a75052540083324c" target="_blank" rel="noopener">SKU-02 知识库与可视化 ¥39.9</a> · <a href="https://ifdian.net/item/1bf5a5e6026711f2827052540083324c" target="_blank" rel="noopener">SKU-03 AutoCAD排错套件 ¥99</a> · <a href="https://ifdian.net/item/3730ac7a026711f2afc152540083324c" target="_blank" rel="noopener">SKU-04 多机AI调度架构 ¥199</a></p>
-        <p><strong>小红书官方店铺（Pandear的店）</strong>：<a href="https://www.xiaohongshu.com/vendor/6b30df4a550d21001561b4da" target="_blank" rel="noopener">官方店铺直达</a>（节庆礼盒、创意好物与定制咨询，同步支持闲鱼 / 微信小店担保交付）。</p>
-      </div>
-      <div class="card">
-        <span class="sku-tag">Global &amp; Open Source · 海外与开源矩阵</span>
-        <h3>International Checkout &amp; Open-Source Tools</h3>
-        <p><strong>Open-Source Starter (MIT)</strong>: Try our free zero-dependency tool <a href="https://github.com/xixu555/aurora-file-tree-map" target="_blank" rel="noopener">github.com/xixu555/aurora-file-tree-map</a> · <a href="https://github.com/xixu555" target="_blank" rel="noopener">GitHub Profile</a> · <a href="https://space.bilibili.com/525062316" target="_blank" rel="noopener">Bilibili Tech Channel</a>.</p>
-        <p><strong>Global Checkout</strong>: Powered by Merchant-of-Record (<strong>Creem / Paddle</strong>) supporting Visa, Mastercard, and automatic regional VAT/sales-tax compliance.</p>
-      </div>
+    <div class="sec-head">
+      <h2>🛡️ 实在话承诺 · Security &amp; Transparent Policies</h2>
     </div>
-  </section>
-  <section>
-    <h2>安全与交付承诺 · Security &amp; Fulfillment Guarantee</h2>
     <ul class="trust-list">
-      <li><strong>零敏感卡片信息存储</strong>：本门户仅展示产品与合规收款入口，不采集银行卡号、CVV 或支付密码。</li>
-      <li><strong>HMAC-SHA256 回调防伪</strong>：自动发卡接口强制校验支付平台签名与实付金额，保障交易与授权一致。</li>
-      <li><strong>清晰售后与退款政策</strong>：购买前请查阅 <a href="terms.html">服务条款 (Terms)</a>、<a href="privacy.html">隐私政策 (Privacy)</a> 与 <a href="refund.html">退款说明 (Refund Policy)</a>。</li>
+      <li>🐱 <strong>先玩后买，绝不割韭菜</strong>：核心文件可视化工具已 MIT 开源免费用，页面上方还能直接点着玩；觉得真能省时间再支持完整套件。</li>
+      <li>🔒 <strong>零敏感信息留存</strong>：本站纯静态托管，绝不采集任何银行卡号、CVV 或支付密码；数字工具与课程交付均由持牌第三方平台（爱发电 / Creem MoR）安全托管。</li>
+      <li>📄 <strong>条款透明（双语合规）</strong>：购买前可随时查阅 <a href="terms.html">服务条款 (Terms)</a>、<a href="privacy.html">隐私政策 (Privacy)</a> 与 <a href="refund.html">退款说明 (Refund Policy)</a>。</li>
     </ul>
   </section>
 </main>
+
 <footer>
   <div class="wrap foot-row">
-    <span>© 2026 Aurora Engineering Studio · Independent Software &amp; Automation</span>
+    <span>© 2026 极光反加班小工坊 · Aurora Engineering Studio · Made with coffee &amp; code</span>
     <span class="nav-links">
+      <a href="demo_tree_map.html">Live Demo</a>
       <a href="terms.html">Terms</a>
       <a href="privacy.html">Privacy</a>
       <a href="refund.html">Refund Policy</a>
